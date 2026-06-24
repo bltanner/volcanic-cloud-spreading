@@ -3,7 +3,7 @@
 
 A series of Jupyter Notebooks for ultimately estimating volume flux of material into a spreading volcanic cloud
 
-Repository contains four notebooks, a conda environment yaml file, and three text files required for the non-axisymmetric model (Notebook 4) which are contained within the non-dimensional-solution zip folder. 
+Repository contains four notebooks, a conda environment yml file, and three text files required for the non-axisymmetric model (Notebook 4) which are contained within the non-dimensional-solution zip folder. 
 
 This repository accompanies the work in Tanner et al. (in prep), and example satellite data can be found in the linked zenodo directory (to be added soon). All results from this work are also included in the zenodo directory.
 
