@@ -1,4 +1,4 @@
-# Estimating volume flux into a spreading volcanic cloud from geostationary satellite imagery
+# Estimating volume flux into a spreading volcanic cloud using geostationary satellite imagery
 
 
 A series of Jupyter Notebooks for ultimately estimating volume flux of material into a spreading volcanic cloud
